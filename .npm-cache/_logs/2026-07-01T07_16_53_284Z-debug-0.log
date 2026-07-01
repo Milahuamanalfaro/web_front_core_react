@@ -1,0 +1,33 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.12.1
+2 info using node@v24.15.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:D:\.npmrc
+5 silly config load:file:C:\Users\ASUS\.npmrc
+6 silly config load:file:C:\Users\ASUS\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm config set global-style true
+8 verbose argv "config" "set" "global-style" "true"
+9 verbose logfile logs-max:10 dir:D:\CAJA PIURA TRABAJO\web_front_core_andino_react-main\.npm-cache\_logs\2026-07-01T07_16_53_284Z-
+10 verbose logfile D:\CAJA PIURA TRABAJO\web_front_core_andino_react-main\.npm-cache\_logs\2026-07-01T07_16_53_284Z-debug-0.log
+11 silly logfile done cleaning log files
+12 info config set "global-style" "true"
+13 verbose stack Error: The `global-style` option is deprecated, and cannot be set in this way
+13 verbose stack       This option has been deprecated in favor of `--install-strategy=shallow`
+13 verbose stack     
+13 verbose stack     at Config.set (C:\Program Files\nodejs\node_modules\npm\lib\commands\config.js:174:15)
+13 verbose stack     at Config.exec (C:\Program Files\nodejs\node_modules\npm\lib\commands\config.js:135:20)
+13 verbose stack     at C:\Program Files\nodejs\node_modules\npm\lib\npm.js:308:81
+13 verbose stack     at Object.start (C:\Program Files\nodejs\node_modules\npm\node_modules\proc-log\lib\index.js:101:21)
+13 verbose stack     at Npm.execCommandClass (C:\Program Files\nodejs\node_modules\npm\lib\npm.js:307:19)
+13 verbose stack     at async Npm.exec (C:\Program Files\nodejs\node_modules\npm\lib\npm.js:193:9)
+13 verbose stack     at async module.exports (C:\Program Files\nodejs\node_modules\npm\lib\cli\entry.js:67:5)
+14 error The `global-style` option is deprecated, and cannot be set in this way
+14 error       This option has been deprecated in favor of `--install-strategy=shallow`
+14 error     
+15 verbose cwd D:\CAJA PIURA TRABAJO\web_front_core_andino_react-main
+16 verbose os Windows_NT 10.0.26200
+17 verbose node v24.15.0
+18 verbose npm  v11.12.1
+19 verbose exit 1
+20 verbose code 1
+21 error A complete log of this run can be found in: D:\CAJA PIURA TRABAJO\web_front_core_andino_react-main\.npm-cache\_logs\2026-07-01T07_16_53_284Z-debug-0.log
